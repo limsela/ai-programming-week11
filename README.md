@@ -123,7 +123,7 @@ MIT License (LICENSE 파일 참고)
 - 단, 삭제한 6명의 실제 점수는 알 수 없으므로 결론에는 "점수가 기록된 100행 기준"이라는 조건을 붙였습니다.
 
 ### 검증
-`pytest -q` → 4 passed (정제 후 100행 / 반 2종류 / 그룹합 = 전체합 / mini.csv 1반 평균 80.0)
+`cd week12` 후 `pytest -q test_analysis.py` → 4 passed (정제 후 100행 / 반 2종류 / 그룹합 = 전체합 / mini.csv 1반 평균 80.0)
 
 ### 12주차 AI 사용
 - AI를 쓴 것 : Claude로 analysis.py · test_analysis.py 작성, 실행 결과 정리, 워크시트 초안 작성
