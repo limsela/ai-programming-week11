@@ -124,3 +124,7 @@ MIT License (LICENSE 파일 참고)
 
 ### 검증
 `pytest -q` → 4 passed (정제 후 100행 / 반 2종류 / 그룹합 = 전체합 / mini.csv 1반 평균 80.0)
+
+### 12주차 AI 사용
+- AI를 쓴 것 : Claude로 analysis.py · test_analysis.py 작성, 실행 결과 정리, 워크시트 초안 작성
+- 내가 직접 판단한 것 : 빈 칸을 0점으로 채우지 않고 삭제한 것, 과목별로 나눠 보고 결론에 조건을 붙인 것
